@@ -1,0 +1,14 @@
+{
+  "name": "@acharyasaagar/utils",
+  "version": "1.0.0",
+  "description": "Personal collection of reusable utilities that have been useful for me across projects",
+  "main": "index.js",
+  "repository": "https://github.com/acharyasaagar/utils",
+  "author": {
+    "name": "Sagar Acharya",
+    "email": "acharyasaagar@gmail.com",
+    "url": "https://sagar.dev"
+  },
+  "license": "MIT",
+  "private": false
+}
